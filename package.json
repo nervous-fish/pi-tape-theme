@@ -1,0 +1,22 @@
+{
+  "name": "pi-tape-theme",
+  "version": "0.1.0",
+  "description": "tape: a Charm-flavoured skin for pi, with hatch tapes, a shimmer working indicator and a mono look",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nervous-fish/pi-tape-theme.git"
+  },
+  "keywords": ["pi-package", "pi", "theme", "tui"],
+  "files": ["index.ts", "themes", "README.md", "LICENSE"],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "pi": {
+    "extensions": ["./index.ts"],
+    "themes": ["./themes/*.json"]
+  }
+}
